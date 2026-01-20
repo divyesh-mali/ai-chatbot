@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshMart Grocery Store</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --white: #ffffff;
+      --primary: #2f855a;
+      --text: #1f2933;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* NAVBAR */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 1100px;
+      margin: auto;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--primary);
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--muted);
+      margin-left: 20px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* HERO */
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 24px 60px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .hero span {
+      color: var(--primary);
+    }
+
+    .hero-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 30px 50px rgba(0,0,0,0.06);
+    }
+
+    /* PRODUCTS */
+    section.products {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px 24px 80px;
+    }
+
+    .products h2 {
+      font-size: 28px;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    .product {
+      background: var(--white);
+      padding: 24px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .product h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .product p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="nav">
+      <div class="logo">FreshMart</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Delivery</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>Your Everyday <span>Grocery Store</span></h1>
+      <p>
+        FreshMart provides fresh produce, daily essentials, and fast
+        home delivery. Need help? Use our customer support chat anytime.
+      </p>
+    </div>
+
+    <div class="hero-card">
+      <h3>Customer Support</h3>
+      <p>
+        Ask about products, store timings, delivery options, payment
+        methods, and more using the chat assistant.
+      </p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <h2>Featured Products</h2>
+
+    <div class="grid">
+      <div class="product">
+        <h3>Fresh Fruits</h3>
+        <p>Seasonal fruits sourced daily for freshness.</p>
+      </div>
+
+      <div class="product">
+        <h3>Vegetables</h3>
+        <p>High-quality vegetables at affordable prices.</p>
+      </div>
+
+      <div class="product">
+        <h3>Dairy Products</h3>
+        <p>Milk, curd, butter, and cheese.</p>
+      </div>
+
+      <div class="product">
+        <h3>Staples</h3>
+        <p>Rice, wheat flour, pulses, and oils.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 FreshMart Grocery Store · Customer Support Available Daily
+  </footer>
+
+  <!-- BOTPRESS CHATBOT -->
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js"></script>
+  <script src="https://files.bpcontent.cloud/2026/01/15/11/20260115114812-ZMV1KXDX.js" defer></script>
+
+</body>
+</html>
